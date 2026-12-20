@@ -1,0 +1,32 @@
+{
+  "boat-frames": {
+    "file": "Boat-Royale-Frames.zip",
+    "size": 173746470,
+    "sha256": "9bd40679e365ff9c74b043d76a4f810803650f524a2006e94056c89a68b8ae7c",
+    "parts": 16
+  },
+  "boat-menu": {
+    "file": "Screen-Recording-16.29.15.mov",
+    "size": 201036612,
+    "sha256": "8e018009c6abf5939e2a90932536e46530cd7c322d3092ec57641c04f6b246cd",
+    "parts": 18
+  },
+  "tanki-frames": {
+    "file": "tanki-frames.zip",
+    "size": 116320857,
+    "sha256": "5c19614fe6ddd8352b3a8c0798193ce059ea072af8881e4e874da5186508db34",
+    "parts": 11
+  },
+  "tanki-match": {
+    "file": "Tanki-Online-29-20.mp4",
+    "size": 55395038,
+    "sha256": "9795240b3b06e17d17891636e31a46e7c076a8c754f1ea2bf55304b0cc989f1b",
+    "parts": 5
+  },
+  "working-files": {
+    "file": "working-files.zip",
+    "size": 71719576,
+    "sha256": "be400e6da7e59dacaf1adb966a69349fdc74ce1d1356e8a9c74a58729c49006b",
+    "parts": 7
+  }
+}
