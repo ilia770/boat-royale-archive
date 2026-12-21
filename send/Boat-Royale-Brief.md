@@ -4,13 +4,16 @@
 
 **Репозиторий публичный, запрос доступа не нужен:** https://github.com/ilia770/boat-royale-archive
 
-Читать ветку `founder-send` и только эти три файла:
+Ветка `founder-send`, папка `send`. Идти так и не шире:
 
-- https://github.com/ilia770/boat-royale-archive/blob/founder-send/send/Boat-Royale-Brief.md
-- https://github.com/ilia770/boat-royale-archive/blob/founder-send/send/Boat-Royale.pdf
-- https://github.com/ilia770/boat-royale-archive/blob/founder-send/send/Boat-Royale-Analysis.pdf
+1. Этот файл. Семь строк сводки ниже. По каждой строке есть ссылка на страницу.
+2. Ревью игрока, кадры: https://raw.githubusercontent.com/ilia770/boat-royale-archive/founder-send/send/Boat-Royale.pdf
+3. Разбор ассистента: https://raw.githubusercontent.com/ilia770/boat-royale-archive/founder-send/send/Boat-Royale-Analysis.pdf  
+   Страница 1 — его оценки, это не балл игры. Страница 2 — сверка с кадрами. Страницы 3–4 — чужие игры. Страница 5 — восемь проверок. Со страницы 6 — длинные заметки. Кадры с подписью: верфь на стр. 6, ремонт на стр. 7, шаги обучения на стр. 8, итог 488 и +476 на стр. 9. С кадра брать только текст подписи.
 
-Папки `current/` и `archive/` на ветке `main` — старые редакции, не задание. Голосовая расшифровка и voice.pdf сняты перед открытием. Цитаты, которые нужны, уже в этом файле. С кадра брать только то, что написано в подписи под ним.
+Список папки: https://github.com/ilia770/boat-royale-archive/tree/founder-send/send
+
+`Boat-Royale.md` и `Boat-Royale-Context.md` в комплект не входят. Ветка `main`, папки `current/`, `archive/`, `media/` и `conversation/` — история, не задание. Голосовой файл снят. Цитаты, которые нужны, уже здесь.
 
 ## Сводка замечаний игрока
 
