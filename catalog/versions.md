@@ -19,11 +19,11 @@
 | P07 | [checked.pdf](../archive/checked.pdf) | 25 | 8676bd4fe277 | [текст](../extracted/P07.txt) |
 | P08 | [Boat-Royale-Analysis.pdf](../archive/Boat-Royale-Analysis.pdf) | 22 | e6e9d68d1123 | [текст](../extracted/P08.txt) |
 | P09 | [upload/Boat-Royale-Developer.pdf](../archive/upload/Boat-Royale-Developer.pdf) | 23 | 1cd50a1ef3bf | [текст](../extracted/P09.txt) |
-| P10 | [voice.pdf](../archive/voice.pdf) | 7 | 2de668294625 | [текст](../extracted/P10.txt) |
+| P10 | voice.pdf снят перед публикацией | 7 | — | текст снят |
 | P11 | [oldilia.pdf](../archive/oldilia.pdf) | 7 | fabdb4a41ec5 | [текст](../extracted/P11.txt) |
 | P12 | [arranged.pdf](../archive/arranged.pdf) | 7 | 2623dd0c3744 | [текст](../extracted/P12.txt) |
 | P13 | [IliaQA.pdf](../archive/IliaQA.pdf) | 7 | 2623dd0c3744 | [текст](../extracted/P13.txt) |
-| P10 | [Ilia-v1-backup.pdf](../archive/Ilia-v1-backup.pdf) | 7 | 2de668294625 | [текст](../extracted/P10.txt) |
+| P10 | Ilia-v1-backup.pdf снят перед публикацией, это была копия voice.pdf | 7 | — | текст снят |
 | P14 | [upload/Boat-Royale-Ilia.pdf](../archive/upload/Boat-Royale-Ilia.pdf) | 7 | 2623dd0c3744 | [текст](../extracted/P14.txt) |
 | P15 | [two-days.pdf](../archive/two-days.pdf) | 15 | d25afada52bc | [текст](../extracted/P15.txt) |
 | P16 | [complete.pdf](../archive/complete.pdf) | 15 | d25afada52bc | [текст](../extracted/P16.txt) |

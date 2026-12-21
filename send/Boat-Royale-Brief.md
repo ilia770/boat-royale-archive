@@ -2,6 +2,16 @@
 
 **Для программиста и фаундера · 16 и 20 декабря 2026 года · MacBook, браузер, VPN через Германию.**
 
+**Репозиторий публичный, запрос доступа не нужен:** https://github.com/ilia770/boat-royale-archive
+
+Читать ветку `founder-send` и только эти три файла:
+
+- https://github.com/ilia770/boat-royale-archive/blob/founder-send/send/Boat-Royale-Brief.md
+- https://github.com/ilia770/boat-royale-archive/blob/founder-send/send/Boat-Royale.pdf
+- https://github.com/ilia770/boat-royale-archive/blob/founder-send/send/Boat-Royale-Analysis.pdf
+
+Папки `current/` и `archive/` на ветке `main` — старые редакции, не задание. Голосовая расшифровка и voice.pdf сняты перед открытием. Цитаты, которые нужны, уже в этом файле. С кадра брать только то, что написано в подписи под ним.
+
 ## Сводка замечаний игрока
 
 | Пункт | Замечание | Ревью | Разбор ассистента |
